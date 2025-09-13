@@ -1,3 +1,7 @@
+// @ts-nocheck
+
+
+
 const path = require('path');
 
 module.exports = ({ env }) => {

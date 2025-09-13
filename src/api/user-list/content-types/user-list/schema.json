@@ -17,17 +17,12 @@
     },
     "Email": {
       "type": "email",
-      "required": true
+      "required": true,
+      "unique": true
     },
     "profile_image": {
-      "type": "media",
-      "multiple": true,
-      "allowedTypes": [
-        "images",
-        "files",
-        "videos",
-        "audios"
-      ]
+      "type": "string",
+      "required": false
     }
   }
 }
